@@ -1,0 +1,39 @@
+# Directories that Ren'Py changes files in.
+/game/saves
+/game/cache
+
+# Compiled script files. These are important for saving, and so should
+# be preserved by developer and build systems after the game has been released.
+/game/**/*.rpyc
+/game/**/*.rpymc
+
+# Files Ren'Py can generate.
+/game/**/*.bak
+/game/**/*.new
+/game/**/*.old
+
+# Error, log, and output files.
+/errors.txt
+/files.txt
+/image_cache.txt
+/log.txt
+/save_dump.txt
+/traceback.txt
+
+# Launcher-generated files.
+/dialogue.tab
+/dialogue.txt
+/strings.json
+
+# Local development and generated builds.
+/tmp/
+/.tmp/
+/output/
+/tests/screenshots/
+/.agents/
+/.codex/
+/和ai的對話紀錄.md
+/參考檔案/乩身1-4.txt
+*.zip
+__pycache__/
+/game/**/*.rpyb
